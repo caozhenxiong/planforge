@@ -1,0 +1,24 @@
+{
+  "name": "planforge",
+  "version": "0.1.0",
+  "description": "PlanForge turns @planforge task requests into approved, visible multi-agent plans before execution.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "blueprint:plan": "tsx src/cli.ts plan",
+    "blueprint:preview": "tsx src/cli.ts preview",
+    "blueprint:list": "tsx src/cli.ts list"
+  },
+  "dependencies": {
+    "tsx": "^4.22.4",
+    "yaml": "^2.6.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^4.1.8"
+  }
+}

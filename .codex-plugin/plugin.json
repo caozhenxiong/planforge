@@ -1,0 +1,23 @@
+{
+  "name": "planforge",
+  "version": "0.1.0",
+  "description": "PlanForge turns @planforge task requests into approved, visible multi-agent plans before execution.",
+  "author": {
+    "name": "PlanForge contributors"
+  },
+  "interface": {
+    "displayName": "PlanForge",
+    "shortDescription": "Create approval-first, visible multi-agent plans in Codex.",
+    "longDescription": "When @planforge is used for a new task, generate and open a complete dynamic DAG preview first, wait for explicit user approval of every node and worker slot, then execute visible Codex worker threads from the main session.",
+    "developerName": "PlanForge contributors",
+    "category": "Productivity",
+    "defaultPrompt": "Create an approval preview for a PlanForge workflow for my current task.",
+    "capabilities": [
+      "Approval-first visual DAG preview",
+      "Dynamic workflow planning",
+      "Visible Codex worker threads",
+      "Plan-only approval preview"
+    ]
+  },
+  "skills": "./skills/"
+}
